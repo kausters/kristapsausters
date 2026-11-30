@@ -1,5 +1,3 @@
-'use strict';
-
 function setAge() {
 	const birth = 719141700 * 1000;
 	const now = Date.now();
@@ -18,6 +16,6 @@ function setItemIndex() {
 	});
 }
 
-// Already running deferred so no need for DOMContentLoaded
+// Module scripts run deferred, so no need for DOMContentLoaded
 setAge();
 setItemIndex();
