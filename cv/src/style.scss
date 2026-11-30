@@ -238,12 +238,11 @@ article {
 	ul {
 		margin: 1em 0 0 1.25em;
 		padding-left: 0;
-		font-weight: 700;
 		list-style: disc outside;
+	}
 
-		strong + span {
-			font-weight: 400;
-		}
+	strong {
+		font-weight: 700;
 	}
 
 	li {

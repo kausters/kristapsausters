@@ -7,11 +7,11 @@ export class Markdown {
 }
 
 /**
- * Tagged template for `Markdown`. Backslashes stay literal (markdown escapes), and the common leading
- * indentation plus surrounding blank lines are removed so indented source doesn't parse as code blocks.
+ * Tagged template for `Markdown`, without interpolation. Backslashes stay literal (markdown escapes), and the
+ * common leading indentation plus surrounding blank lines are removed so indented source doesn't parse as code.
  */
-export function md(strings: TemplateStringsArray, ...values: readonly string[]): Markdown {
-	const lines = String.raw({ raw: strings.raw }, ...values).split('\n');
+export function md(strings: TemplateStringsArray): Markdown {
+	const lines = strings.raw.join('').split('\n');
 	const indents = lines.filter((line) => line.trim() !== '').map((line) => /^\s*/.exec(line)?.[0].length ?? 0);
 	const indent = Math.min(...indents);
 	return new Markdown(lines.map((line) => line.slice(indent)).join('\n').trim());

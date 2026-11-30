@@ -1,11 +1,18 @@
 import { resolve } from 'node:path';
 import { defineConfig } from 'vite';
-import { directoryRedirect } from './lib/plugins/directory-redirect';
+import { cvPages } from './lib/plugins/cv-pages.ts';
+import { directoryRedirect } from './lib/plugins/directory-redirect.ts';
 
 export default defineConfig({
 	base: './',
 	appType: 'mpa',
-	plugins: [directoryRedirect],
+	plugins: [
+		directoryRedirect,
+		cvPages({
+			'work/index.html': 'en',
+			'darbs/index.html': 'lv',
+		}),
+	],
 	build: {
 		rollupOptions: {
 			input: {
