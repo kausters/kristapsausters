@@ -5,6 +5,8 @@
 		"moduleResolution": "bundler",
 		"lib": ["es2022", "dom", "dom.iterable"],
 		"types": ["node", "vite/client"],
+		"jsx": "react-jsx",
+		"allowImportingTsExtensions": true,
 		"isolatedModules": true,
 		"noEmit": true
 	}
