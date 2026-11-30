@@ -32,7 +32,7 @@ export function CvPage({ locale, name, strings, jobs }: CvPageProps) {
 	const title = `${name}: ${strings.page}`;
 
 	return (
-		<html lang={strings.lang}>
+		<html lang={locale}>
 			<head>
 				<meta charSet="utf-8" />
 				<meta name="description" content={title} />

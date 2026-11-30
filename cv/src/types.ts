@@ -19,7 +19,6 @@ export interface Job {
 }
 
 export interface LocaleStrings {
-	lang: string;
 	/** Page name, appended to the person's name in the title. */
 	page: string;
 	/** Résumé PDF, relative to the page. */
