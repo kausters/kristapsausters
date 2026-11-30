@@ -1,10 +1,10 @@
 import { localized } from '../src/locale';
 import { md } from '../src/markdown';
-import type { Job } from '../src/types';
+import { CURRENT, type Job } from '../src/types';
 
 export const jobs: readonly Job[] = [
 	{
-		section: 'current',
+		section: CURRENT,
 		title: localized({ en: 'Front-end development', lv: 'Front-end izstrāde' }),
 		subtitle: localized({ en: 'and team tech lead', lv: 'un komandas tehniskā vadība' }),
 		company: md`[Printify](https://printify.com/)`,

@@ -1,9 +1,12 @@
 import type { Localizable } from './locale';
 import type { Markdown } from './markdown';
 
+/** Section value for ongoing jobs, headed by the locale's "current" label. */
+export const CURRENT = 'current';
+
 export interface Job {
 	/** Jobs with equal adjacent `section` values share one `<section>`, headed by the year or the "current" label. */
-	section: 'current' | number;
+	section: typeof CURRENT | number;
 	title: Localizable<string>;
 	/** Second heading line, rendered in `<small>`. */
 	subtitle?: Localizable<string>;

@@ -1,5 +1,5 @@
 import type { Locale } from '../locale';
-import type { Job, LocaleStrings } from '../types';
+import { CURRENT, type Job, type LocaleStrings } from '../types';
 import { JobArticle } from './JobArticle';
 
 interface CvPageProps {
@@ -47,7 +47,7 @@ export function CvPage({ locale, name, strings, jobs }: CvPageProps) {
 				</header>
 				{groupBySection(jobs).map(({ section, jobs }) => (
 					<section key={section}>
-						<h1>{section === 'current' ? strings.current : strings.year(section)}</h1>
+						<h1>{section === CURRENT ? strings.current : strings.year(section)}</h1>
 						{jobs.map((job, index) => (
 							<JobArticle key={index} job={job} locale={locale} />
 						))}
