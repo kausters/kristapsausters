@@ -2,13 +2,10 @@ import { localized } from '../src/locale';
 import { md } from '../src/markdown';
 import type { Job } from '../src/types';
 
-const frontEndDevelopment = localized({ en: 'Front-end development', lv: 'Front-end izstrāde' });
-const webDevelopment = localized({ en: 'Web development', lv: 'Web izstrāde' });
-
 export const jobs: readonly Job[] = [
 	{
 		section: 'current',
-		title: frontEndDevelopment,
+		title: localized({ en: 'Front-end development', lv: 'Front-end izstrāde' }),
 		subtitle: localized({ en: 'and team tech lead', lv: 'un komandas tehniskā vadība' }),
 		company: md`[Printify](https://printify.com/)`,
 		when: localized({ en: 'Fall 2019–Present', lv: '2019. rudens–Pašlaik' }),
@@ -32,7 +29,7 @@ export const jobs: readonly Job[] = [
 	},
 	{
 		section: 2019,
-		title: frontEndDevelopment,
+		title: localized({ en: 'Front-end development', lv: 'Front-end izstrāde' }),
 		company: md`[MikroTik](https://mikrotik.com/)`,
 		when: localized({ en: 'Summer 2019', lv: '2019. vasara' }),
 		where: 'VEF, Rīga',
@@ -51,7 +48,7 @@ export const jobs: readonly Job[] = [
 	},
 	{
 		section: 2016,
-		title: frontEndDevelopment,
+		title: localized({ en: 'Front-end development', lv: 'Front-end izstrāde' }),
 		company: localized({
 			en: md`[Citadele Bank](https://www.citadele.lv/en)`,
 			lv: md`[Banka Citadele](https://www.citadele.lv/lv)`,
@@ -82,7 +79,7 @@ export const jobs: readonly Job[] = [
 	},
 	{
 		section: 2015,
-		title: webDevelopment,
+		title: localized({ en: 'Web development', lv: 'Web izstrāde' }),
 		company: md`[Not Perfect | Y&R Riga](http://not-perfect.com)`,
 		when: '2015–2016',
 		where: 'Aristida Briāna iela, Rīga',
@@ -150,7 +147,7 @@ export const jobs: readonly Job[] = [
 	},
 	{
 		section: 2013,
-		title: webDevelopment,
+		title: localized({ en: 'Web development', lv: 'Web izstrāde' }),
 		company: md`[Weby / Armadillo](http://armadillo.lv)`,
 		when: localized({ en: 'Winter 2013', lv: '2013. ziema' }),
 		where: 'Raiņa bulvāris, Rīga',
