@@ -1,3 +1,5 @@
+@use 'sass:color';
+
 body {
 	background: #f8f8f8;
 	color: #1a1a1a;
@@ -179,7 +181,7 @@ article {
 			color: #555;
 
 			@media (prefers-color-scheme: dark) {
-				color: lighten(#555, 33%);
+				color: color.adjust(#555, $lightness: 33%);
 			}
 		}
 	}
@@ -196,7 +198,7 @@ article {
 		color: #555;
 
 		@media (prefers-color-scheme: dark) {
-			color: lighten(#555, 33%);
+			color: color.adjust(#555, $lightness: 33%);
 		}
 
 		li:before {
@@ -254,7 +256,7 @@ a {
 	text-decoration: none;
 
 	@media (prefers-color-scheme: dark) {
-		color: lighten(#05c, 20%);
+		color: color.adjust(#05c, $lightness: 20%);
 	}
 
 	&:focus,
@@ -266,7 +268,7 @@ a {
 		color: #795ebb;
 
 		@media (prefers-color-scheme: dark) {
-			color: lighten(#795ebb, 20%);
+			color: color.adjust(#795ebb, $lightness: 20%);
 		}
 	}
 }

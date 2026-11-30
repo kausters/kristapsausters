@@ -1,5 +1,3 @@
-'use strict';
-
 function setAge() {
 	const birth = 719141700 * 1000;
 	const now = Date.now();
@@ -8,16 +6,18 @@ function setAge() {
 	const age = new Date(now - birth).getFullYear() - 1970;
 
 	const element = document.getElementById('age');
-	element.innerText = age.toString();
+	if (element) {
+		element.innerText = age.toString();
+	}
 }
 
 function setItemIndex() {
-	const list = document.querySelector('ul');
-	Array.from(list.children).forEach((item: HTMLElement, index) => {
+	const items = document.querySelectorAll<HTMLLIElement>('ul:first-of-type > li');
+	items.forEach((item, index) => {
 		item.style.setProperty('--index', (index + 1).toString());
 	});
 }
 
-// Already running deferred so no need for DOMContentLoaded
+// Module scripts run deferred, so no need for DOMContentLoaded
 setAge();
 setItemIndex();
