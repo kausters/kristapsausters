@@ -5,6 +5,7 @@
 		"moduleResolution": "bundler",
 		"lib": ["es2022", "dom", "dom.iterable"],
 		"types": ["node", "vite/client"],
+		"jsx": "react-jsx",
 		"isolatedModules": true,
 		"noEmit": true
 	}
